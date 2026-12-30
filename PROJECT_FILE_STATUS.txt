@@ -1,0 +1,30 @@
+PROJECT FILE STATUS
+
+Included exactly from the text supplied in this conversation:
+- backend/.gitignore
+- backend/main.py
+- backend/README.md
+- backend/requirements.txt
+- frontend/.gitignore
+- frontend/package.json
+- frontend/README.md
+- frontend/src/App.css
+- frontend/src/App.js
+- frontend/src/index.css
+- frontend/src/index.js
+- frontend/public/manifest.json
+- frontend/public/robots.txt
+
+Still not supplied in this message set:
+- frontend/src/components/InfoAssistant.js
+- frontend/src/components/ActionAdvisor.js
+- frontend/src/components/ChatbotAwareness.js
+- frontend/src/components/DataAnalyzer.js
+- frontend/src/components/ClimatePledge.js
+- frontend/public/index.html
+- frontend/src/reportWebVitals.js (imported by index.js)
+- frontend/src/setupTests.js, App.test.js, logo.svg (optional Create React App files)
+- frontend/public/favicon.ico, logo192.png, logo512.png (optional image assets referenced by manifest)
+
+The five component files and public/index.html are required for a complete functioning React app. They have not been fabricated.
+No .env file or API key is included. Create backend/.env locally with OPENAI_API_KEY=<your OpenRouter API key>; do not commit it.
